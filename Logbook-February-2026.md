@@ -27,3 +27,17 @@
 [4]: https://github.com/cardano-foundation/cardano-balance-transaction/pull/4
 [5]: https://github.com/cardano-foundation/cardano-balance-transaction/pull/5
 [6]: https://github.com/cardano-foundation/cardano-balance-transaction/pull/6
+
+## Wednesday 18th
+
+### Node 10.6.2 upgrade (PV)
+
+Issues: [#7][i7], [#9][i9]
+
+- Merged [feat: bump dependencies to cardano-node 10.6.2 #8][8]
+- Opened [#7][i7] — add DijkstraEra support for cardano-node 10.6.2
+- Opened [#9][i9] — remove cardano-api dependency
+
+[8]: https://github.com/cardano-foundation/cardano-balance-transaction/pull/8
+[i7]: https://github.com/cardano-foundation/cardano-balance-transaction/issues/7
+[i9]: https://github.com/cardano-foundation/cardano-balance-transaction/issues/9
