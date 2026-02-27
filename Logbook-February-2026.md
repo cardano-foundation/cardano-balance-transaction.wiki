@@ -38,6 +38,11 @@ Issues: [#7][i7], [#9][i9]
 - Opened [#7][i7] — add DijkstraEra support for cardano-node 10.6.2
 - Opened [#9][i9] — remove cardano-api dependency
 
+### Dependency bounds (PV)
+
+- Opened [fix: relax cardano-addresses lower bound to 4.0.0 #10][10]
+
 [8]: https://github.com/cardano-foundation/cardano-balance-transaction/pull/8
+[10]: https://github.com/cardano-foundation/cardano-balance-transaction/pull/10
 [i7]: https://github.com/cardano-foundation/cardano-balance-transaction/issues/7
 [i9]: https://github.com/cardano-foundation/cardano-balance-transaction/issues/9
